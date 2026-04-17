@@ -1,45 +1,45 @@
 $HOME/.config/kitty/theme.conf|killall -SIGUSR1 kitty
 
-foreground              #FFFFFF
-background              #0A0101
-selection_foreground    #0A0101
-selection_background    #FFFFFF
-cursor                  #B41211 
-cursor_text_color       #FFFFFF
+foreground              #ffb3d9
+background              #0a0812
+selection_foreground    #0a0812
+selection_background    #ff4da6
+cursor                  #ff4da6
+cursor_text_color       #0a0812
 
-active_tab_foreground     #0A0101
-active_tab_background     #4E0405
-inactive_tab_foreground   #4E0405
-inactive_tab_background   #0A0101
+active_tab_foreground     #0a0812
+active_tab_background     #ff4da6
+inactive_tab_foreground   #ff80bf
+inactive_tab_background   #1a1528
 
 # black
-color0      #522929
-color8      #8F5757
+color0      #3d2f5a
+color8      #5a4680
 
 # red
-color1      #FFCCCC
-color9      #F0ABAA
+color1      #ff007f
+color9      #ff4da6
 
 # green
-color2      #FFCCCC
-color10     #F0AAAA
+color2      #ff80bf
+color10     #ffb3d9
 
 # yellow
-color3      #FFCCCD
-color11     #F0AAAB
+color3      #fcee0a
+color11     #fff44d
 
-# blue
-color4      #E69A9A
-color12     #E69A9A
+# blue — rosa vivo para directorios/enlaces (como Red-Stone)
+color4      #ff4da6
+color12     #ff80bf
 
 # magenta
-color5      #E69A9A
-color13     #E69A9A
+color5      #bd34fe
+color13     #d974ff
 
-# cyan
-color6      #E69A9B
-color14     #E69A9B
+# cyan — reservado para highlights puntuales
+color6      #00f0ff
+color14     #00c8d4
 
 # white
-color7      #FFCCCC
-color15     #F0ABAA
+color7      #ffb3d9
+color15     #ffd6ec
